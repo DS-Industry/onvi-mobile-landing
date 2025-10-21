@@ -73,6 +73,14 @@ export default function Footer() {
                             >
                                 Удаление данных
                             </Link>
+                            <Link
+                                href="https://docs.google.com/document/d/1zqgcqbfsn7_64tUcD5iN7t9DkYt8YdqC/edit?usp=sharing&ouid=111405890257322006921&rtpof=true&sd=true"
+                                target="_blank"
+                                rel="noreferrer noopener"
+                                className="text-orange-500 hover:text-orange-400 transition"
+                            >
+                                Программа лояльности
+                            </Link>
                         </div>
 
                     </div>
